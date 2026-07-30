@@ -1,0 +1,125 @@
+body{
+    display: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(30, 38%, 92%);
+
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    border-radius:10px ;
+    overflow: hidden;
+    background-color:hsl(0, 0%, 100%);
+    max-width:600px;
+   margin: auto;
+}
+img{
+    object-fit: cover;
+    width: 100%;
+    display: block;
+}
+
+.content{
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card_label{
+    font-family: 'montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: hsl(228, 12%, 48%);
+}
+
+.card_title{
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: hsl(212, 21%, 14%);
+}
+
+.card_desc{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: hsl(228, 12%, 48%);
+}
+
+.card_price_row{
+    display: flex;
+    align-items: center;
+    gap:16px;
+
+}
+
+.card_price{
+    font-family: 'fraunces',serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: hsl(158, 36%, 37%);
+}
+
+.old_card_price{
+    font-family: 'Montserrat',sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+}
+
+.card_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.card_button:hover{
+    background-color: hsl(158, 43%, 18%);
+}
+
+.card_button img{
+    width: 15px;
+    height: 15px;
+}
+.attribution {
+  margin-top: auto;
+  
+}
+
+
+@media(min-width:600px){
+    .card{
+        flex-direction: row;
+    }
+
+
+.card_image{
+    width:50%;
+    height:auto;
+}
+
+.content{
+    width: 50%;
+    padding: 32px;
+    justify-content: center;
+}
+}
